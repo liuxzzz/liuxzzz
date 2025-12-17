@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @liuxzzz
-- 👀 I’m interested in 🎸 🐱 🚴 💻
-- 🌱 I’m currently learning deep learning
+- 🎄 I’m currently working on Hangzhou
+- 👀 I’m interested in 🎸 🐱 💻
+- 🌱 I’m currently learning agent
 - 📫 How to reach me liuhz110805@gmail.com
 
 <!---

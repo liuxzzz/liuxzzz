@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="180" viewBox="0 0 560 180" role="img" aria-labelledby="title description">
+  <title id="title">Finance &amp; AI News Agent</title>
+  <desc id="description">Three news sources converging into a curated research digest.</desc>
+
+  <rect width="560" height="180" rx="10" fill="#20242b"/>
+  <g fill="none" stroke="#353a42" stroke-width="1">
+    <path d="M0 45H560M0 90H560M0 135H560M70 0V180M140 0V180M210 0V180M280 0V180M350 0V180M420 0V180M490 0V180"/>
+  </g>
+  <g font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="11" fill="#f0e9dd" letter-spacing="2">
+    <text x="25" y="30">02 / RESEARCH &amp; CURATION</text>
+  </g>
+
+  <g fill="none" stroke="#8faeaa" stroke-width="2">
+    <path d="M172 74h38v35h55m-93 0h93m-93 35h38v-35"/>
+  </g>
+  <g fill="#2b3038" stroke="#8faeaa" stroke-width="1.5">
+    <rect x="131" y="58" width="42" height="30" rx="6"/>
+    <rect x="131" y="94" width="42" height="30" rx="6"/>
+    <rect x="131" y="130" width="42" height="30" rx="6"/>
+  </g>
+  <path d="M142 69h20m-20 7h13m-13 29h20m-20 7h13m-13 29h20m-20 7h13" stroke="#8faeaa" stroke-width="2" stroke-linecap="round"/>
+  <rect x="265" y="52" width="141" height="112" rx="8" fill="#f0e9dd"/>
+  <rect x="280" y="68" width="47" height="5" rx="2" fill="#577f7a"/>
+  <path d="M280 87h109m-109 9h84m-84 29h109m-109 9h91m-91 9h66" stroke="#c2b9aa" stroke-width="3" stroke-linecap="round"/>
+  <path d="M280 112h67" stroke="#577f7a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="406" cy="65" r="16" fill="#8faeaa"/>
+  <path d="m399 65 5 5 9-10" stroke="#20242b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M523 22h12v12m-12 0 12-12" fill="none" stroke="#8faeaa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

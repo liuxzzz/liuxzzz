@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 388" width="1200" height="388">
+<title>liuxz · AI agents and creative tools</title>
+<desc>A husky robot at a laptop follows a small orange star with its eyes.</desc>
+<g font-family="Arial, sans-serif" fill="#f0f3f6" transform="translate(38 60)" text-anchor="start">
+<text y="46" font-family="monospace" font-size="19" letter-spacing="3" fill="#bac3ce">SHENZHEN  /  22.54° N</text>
+<text x="-9" y="189" font-size="158" font-weight="bold" letter-spacing="-4">liuxz<tspan fill="#ff976e">.</tspan></text>
+<text y="256" font-size="34" letter-spacing="-.7">I build AI agents and creative tools.</text></g>
+<g transform="translate(685 4)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M8 338H473" stroke="#505a69" stroke-width="2"/>
+<path d="M43 184Q-20 82 103 94T252 42" fill="none" stroke="#505a69" stroke-width="2.4" stroke-dasharray="5 9"/>
+<path d="M92 75Q96 106 126 110Q96 114 92 145Q88 114 58 110Q88 106 92 75" fill="#ff976e"/>
+<g stroke="#242631" stroke-width="4.5">
+<path d="M316 312C411 342 432 261 399 237Q387 224 407 224C490 234 474 354 356 334Z" fill="#bcb6e4"/>
+<path d="M224 335Q176 215 287 219Q394 208 380 336Z" fill="#f8f7f4"/>
+<g transform="rotate(-10 278 161)">
+<path d="M174 136Q156 88 173 36Q181 8 253 89M306 89Q385 12 392 47Q404 105 382 143" fill="#383947"/>
+<path d="M187 109L187 57L230 93M332 93L377 58L370 117" fill="#ffad85" stroke="none"/>
+<rect x="146" y="134" width="268" height="67" rx="24" fill="#b4addc"/>
+<path d="M158 170Q159 67 277 68Q395 66 400 170Q409 250 277 250Q151 248 158 170" fill="#faf9f5"/>
+<rect x="176" y="109" width="196" height="112" rx="56" fill="#1b1c24"/>
+<path d="M222 150V175M303 150V175" stroke="#fff" stroke-width="19"/>
+<path d="M249 187Q259 202 270 187" fill="none" stroke="#fb9c77" stroke-width="6"/>
+</g>
+<path d="M287 332Q280 293 315 293Q350 295 341 332Z" fill="#faf9f5"/>
+<path d="M89 331L54 210Q51 196 66 196H234Q246 196 250 210L283 331Z" fill="#ccc7ef"/>
+<rect x="84" y="320" width="274" height="17" rx="8" fill="#eeeefa"/>
+<path d="M143 245L161 259L151 273M172 272H192" stroke-width="7" fill="none"/>
+</g>
+<path d="M418 98h24m-12 -12v24M123 41h14m-7 -7v14" stroke="#bac3ce" stroke-width="3"/>
+<circle cx="36" cy="161" r="7" fill="#94b879"/>
+</g></svg>

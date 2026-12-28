@@ -1,31 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 650" width="600" height="650">
 <title>liuxz · AI agents and creative tools</title>
-<desc>A husky robot at a laptop follows a small orange star with its eyes.</desc>
+<desc>A robot cat pauses typing to look up at a chip and the Claude and OpenAI logos.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.head,.face,.look,.blink,.paw,.tail,.trail,.idea,.dot,.code{animation:pose 8s ease-in-out infinite}
+.head{transform-origin:278px 161px}
+.face{animation-name:face}
+.look{animation-name:look}
+.blink{animation-name:blink;transform-origin:260px 163px}
+.paw{animation-name:tap;transform-origin:314px 331px}
+.tail{animation-name:wave;transform-origin:368px 321px}
+.trail{animation-name:flow;animation-timing-function:linear}
+.idea{animation-name:glow;transform-origin:0 0}
+.dot{animation-name:think;transform-box:fill-box;transform-origin:center}
+.code{animation-name:type}
+@keyframes pose{
+0%,30%,84%,100%{transform:translate(0px,3px) rotate(-3deg)}
+9%,23%,93%{transform:translate(0px,6px) rotate(-3deg)}
+36%{transform:translate(0px,7px) rotate(-4deg)}
+46%,71%{transform:translate(-3px,-4px) rotate(-7deg)}
+58%{transform:translate(-3px,-6px) rotate(-8deg)}
+}
+@keyframes face{0%,33%,83%,100%{transform:translate(-2px,2px)}46%,71%{transform:translate(-8px,-5px)}}
+@keyframes look{0%,31%,80%,100%{transform:translate(-4px,-5px)}42%,53%{transform:translate(-8px,-6px)}60%,72%{transform:translate(-3px,-10px)}}
+@keyframes blink{0%,16%,18.5%,34%,37%,73%,76%,100%{transform:scaleY(1)}17%,35.5%,74.5%{transform:scaleY(.09)}}
+@keyframes tap{0%,5%,10%,17%,22%,27%,32%,83%,89%,94%,100%{transform:none}2%,7%,12%,19%,24%,29%,86%,91%,97%{transform:translateY(-8px) rotate(-6deg)}}
+@keyframes wave{0%,32%,77%,100%{transform:none}16%,89%{transform:rotate(6deg)}52%,64%{transform:rotate(-8deg)}}
+@keyframes flow{to{stroke-dashoffset:140}}
+@keyframes glow{0%,37%,62%,100%{transform:scale(1)}48%{transform:scale(1.19)}}
+@keyframes think{0%,44%,73%,100%{opacity:0;transform:scale(.3)}49%,68%{opacity:1;transform:scale(1)}}
+@keyframes type{0%,15%,34%,81%,100%{opacity:1}7%,23%,91%{opacity:.15}}
+}
+</style>
 <g font-family="Arial, sans-serif" fill="#1f2328" transform="translate(300 6)" text-anchor="middle">
 <text y="46" font-family="monospace" font-size="22" letter-spacing="3" fill="#505961">SHENZHEN  /  22.54° N</text>
 <text x="-7" y="189" font-size="158" font-weight="bold" letter-spacing="-4">liuxz<tspan fill="#dc6137">.</tspan></text>
 <text y="256" font-size="29" letter-spacing="-.7">I build AI agents and creative tools.</text></g>
 <g transform="translate(60 284)" stroke-linejoin="round" stroke-linecap="round">
 <path d="M8 338H473" stroke="#ccd2d9" stroke-width="2"/>
-<path d="M43 184Q-20 82 103 94T252 42" fill="none" stroke="#ccd2d9" stroke-width="2.4" stroke-dasharray="5 9"/>
-<path d="M92 75Q96 106 126 110Q96 114 92 145Q88 114 58 110Q88 106 92 75" fill="#dc6137"/>
+<path class="trail" d="M48 192Q42 185 38 177M31 122Q31 111 36 105M79 63Q90 55 96 47M145 24Q217 5 269 46" stroke="#bec7d2" stroke-width="2.6" stroke-dasharray="5 9" fill="none"/>
+<g transform="translate(31 150) rotate(-14)" stroke="#63934c" stroke-width="3.5">
+<path d="M-9-22v44M0-22v44M9-22v44M-22-9h44M-22 0h44M-22 9h44"/>
+<rect x="-16" y="-16" width="32" height="32" rx="5" fill="#eff5ea"/><rect x="-7" y="-7" width="14" height="14" rx="2" stroke="none" fill="#94b879"/></g>
+<!-- Simple Icons 13.21.0 -->
+<g transform="translate(54 80)" fill="#dc6137"><g class="idea"><g transform="scale(2.1) translate(-12 -12)"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></g></g></g>
+<g transform="translate(118 28)" fill="#343541"><g class="idea" style="animation-delay:.85s"><g transform="scale(1.72) translate(-12 -12)"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></g></g></g>
+
 <g stroke="#242631" stroke-width="4.5">
-<path d="M316 312C411 342 432 261 399 237Q387 224 407 224C490 234 474 354 356 334Z" fill="#bcb6e4"/>
+<path class="tail" d="M316 312C411 342 432 261 399 237Q387 224 407 224C490 234 474 354 356 334Z" fill="#bcb6e4"/>
 <path d="M224 335Q176 215 287 219Q394 208 380 336Z" fill="#f8f7f4"/>
-<g transform="rotate(-10 278 161)">
+<g class="head" transform="rotate(-10 278 161)">
 <path d="M174 136Q156 88 173 36Q181 8 253 89M306 89Q385 12 392 47Q404 105 382 143" fill="#383947"/>
 <path d="M187 109L187 57L230 93M332 93L377 58L370 117" fill="#ffad85" stroke="none"/>
 <rect x="146" y="134" width="268" height="67" rx="24" fill="#b4addc"/>
 <path d="M158 170Q159 67 277 68Q395 66 400 170Q409 250 277 250Q151 248 158 170" fill="#faf9f5"/>
-<rect x="176" y="109" width="196" height="112" rx="56" fill="#1b1c24"/>
-<path d="M222 150V175M303 150V175" stroke="#fff" stroke-width="19"/>
-<path d="M249 187Q259 202 270 187" fill="none" stroke="#fb9c77" stroke-width="6"/>
+<g class="face"><rect x="176" y="109" width="196" height="112" rx="56" fill="#1b1c24"/>
+<g class="look"><g class="blink"><path d="M222 150V175M303 150V175" stroke="#fff" stroke-width="19"/></g>
+<path d="M252 191Q262.5 205 273 191" fill="none" stroke="#fb9c77" stroke-width="6"/></g></g>
 </g>
-<path d="M287 332Q280 293 315 293Q350 295 341 332Z" fill="#faf9f5"/>
+<path class="paw" d="M287 332Q280 293 315 293Q350 295 341 332Z" fill="#faf9f5"/>
 <path d="M89 331L54 210Q51 196 66 196H234Q246 196 250 210L283 331Z" fill="#ccc7ef"/>
 <rect x="84" y="320" width="274" height="17" rx="8" fill="#eeeefa"/>
-<path d="M143 245L161 259L151 273M172 272H192" stroke-width="7" fill="none"/>
+<path d="M143 245L161 259L151 273" stroke-width="7" fill="none"/>
+<path class="code" d="M172 272H192" stroke-width="7"/>
 </g>
-<path d="M418 98h24m-12 -12v24M123 41h14m-7 -7v14" stroke="#505961" stroke-width="3"/>
-<circle cx="36" cy="161" r="7" fill="#94b879"/>
+<path d="M418 98h24m-12 -12v24" stroke="#505961" stroke-width="3"/>
+<g opacity="0" class="dot" fill="#a49bd7"><circle cx="130" cy="148" r="4"/></g>
+<circle opacity="0" class="dot" style="animation-delay:.32s" cx="120" cy="128" r="6" fill="#94b879"/>
+<circle opacity="0" class="dot" style="animation-delay:.64s" cx="103" cy="107" r="8" fill="#dc6137"/>
 </g></svg>
